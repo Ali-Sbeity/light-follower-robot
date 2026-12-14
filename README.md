@@ -1,7 +1,6 @@
 An Arduino based robot project with two versions that use light sensors to detect and follow a light source.
 
 
-**Versions** 
 
 ***-Version 1:*** Basic light following robot. 
 
