@@ -22,8 +22,8 @@ int lastButtonState = HIGH;
 
 int tolerance = 50;
 
-int forwardSpeed = 120;
-int turnSpeed = 80;
+int forwardSpeed = 200;
+int turnSpeed = 120;
 
 void setup()
 {
