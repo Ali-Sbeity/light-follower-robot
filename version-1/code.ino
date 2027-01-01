@@ -49,6 +49,7 @@ void loop()
   if(buttonState == LOW && lastButtonState == HIGH)
   {
     robotOn = !robotOn;
+    delay(50);
   }
 
   lastButtonState = buttonState;
